@@ -6,7 +6,7 @@ of instant noodles to /output/entry.txt.
 
 import os
 
-LINE = "Melt one slice of American cheese into the broth as it boils: it emulsifies into a silky, creamy sauce that clings to every springy strand like tonkotsu."
+LINE = "Melt one slice of American cheese into the broth as it boils: it melts into a silky, golden sauce that clings to every springy strand like rich tonkotsu."
 
 
 def main() -> None:
